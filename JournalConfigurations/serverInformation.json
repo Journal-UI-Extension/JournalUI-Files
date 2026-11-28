@@ -1,6 +1,6 @@
 {
 	"serverUrl": "https://journalui.ru",
-	"CanBuySub": true,
+	"CanBuySub": false,
 	"onMaintaince": false,
 	"subCost": 119,
 	"discount": 50,
