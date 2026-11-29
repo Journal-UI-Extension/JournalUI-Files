@@ -820,6 +820,15 @@
 		visible: true
 	},
 	97: {
+		wallpaperName: "Maxwell Cat",
+		wallpaperPreview: "https://github.com/Journal-UI-Extension/JournalUI-Files/blob/main/WallItems/MaxwellCatPreview.jpg?raw=true",
+		wallpaperVideoLink: "https://raw.githubusercontent.com/Journal-UI-Extension/JournalUI-Files/refs/heads/main/WallItems/Maxwell%20Cat.mp4",
+		wallpaperEngineLink: null,
+		tag: "Mems",
+		isYouTube: false,
+		visible: true
+	},
+	98: {
 		wallpaperName: "Mountain Night",
 		wallpaperPreview: "https://github.com/Journal-UI-Extension/JournalUI-Files/blob/main/WallItems/MountainNight.jpg?raw=true",
 		wallpaperVideoLink: "https://github.com/Journal-UI-Extension/JournalUI-Files/raw/refs/heads/main/WallItems/MountainNight.mp4",
