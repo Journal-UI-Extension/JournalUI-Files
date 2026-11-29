@@ -1,0 +1,6 @@
+{
+    "server": "https://journalui.ru",
+    "endOfLife": false,
+    "aiResolveEnabled": false,
+    "aiTrainingEnabled": true
+}
